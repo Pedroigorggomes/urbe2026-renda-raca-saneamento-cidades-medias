@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="724.32pt" height="223.92pt" viewBox="0 0 724.32 223.92" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 223.92 
+L 724.32 223.92 
+L 724.32 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 16.277647 81.36 
+L 147.571765 81.36 
+L 147.571765 43.92 
+L 16.277647 43.92 
+z
+" clip-path="url(#p3c97d58bc0)" style="fill: #d4ecec; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 156.042353 81.36 
+L 287.336471 81.36 
+L 287.336471 43.92 
+L 156.042353 43.92 
+z
+" clip-path="url(#p3c97d58bc0)" style="fill: #a8d6d6; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 295.807059 81.36 
+L 427.101176 81.36 
+L 427.101176 43.92 
+L 295.807059 43.92 
+z
+" clip-path="url(#p3c97d58bc0)" style="fill: #6fbaba; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 435.571765 81.36 
+L 566.865882 81.36 
+L 566.865882 43.92 
+L 435.571765 43.92 
+z
+" clip-path="url(#p3c97d58bc0)" style="fill: #2a9a9a; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 575.336471 81.36 
+L 706.630588 81.36 
+L 706.630588 43.92 
+L 575.336471 43.92 
+z
+" clip-path="url(#p3c97d58bc0)" style="fill: #1f5f7a; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 16.277647 213.12 
+L 237.924706 213.12 
+L 237.924706 135.36 
+L 16.277647 135.36 
+z
+" clip-path="url(#p3c97d58bc0)" style="fill: #eef6f7; stroke: #7db7c9; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 249.218824 213.12 
+L 470.865882 213.12 
+L 470.865882 135.36 
+L 249.218824 135.36 
+z
+" clip-path="url(#p3c97d58bc0)" style="fill: #eef6f7; stroke: #7db7c9; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 482.16 213.12 
+L 703.807059 213.12 
+L 703.807059 135.36 
+L 482.16 135.36 
+z
+" clip-path="url(#p3c97d58bc0)" style="fill: #eef6f7; stroke: #7db7c9; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0c303a" x="16.277647" y="17.897559" transform="rotate(-0 16.277647 17.897559)">Ordenação dos setores em cada cidade, pelo rendimento médio do responsável (V06004)</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 18.275274 34.56 
+Q 362.157622 34.56 704.474722 34.56 
+" style="fill: none; stroke: #2a9a9a; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 700.474722 32.56 
+L 704.474722 34.56 
+L 700.474722 36.56 
+" style="fill: none; stroke: #2a9a9a; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0c303a" x="81.924706" y="66.016953" transform="rotate(-0 81.924706 66.016953)">Q1</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0c303a" x="221.689412" y="66.016953" transform="rotate(-0 221.689412 66.016953)">Q2</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0c303a" x="361.454118" y="66.016953" transform="rotate(-0 361.454118 66.016953)">Q3</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="501.218824" y="66.016953" transform="rotate(-0 501.218824 66.016953)">Q4</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="640.983529" y="66.016953" transform="rotate(-0 640.983529 66.016953)">Q5</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0c303a" x="362.16" y="99.501891" transform="rotate(-0 362.16 99.501891)">Cada quintil reúne cerca de 20% dos setores da cidade; os totais de pessoas e de domicílios variam entre quintis.</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0c303a" x="16.277647" y="122.879863" transform="rotate(-0 16.277647 122.879863)">Agregação e comparação</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0c303a" x="127.101176" y="161.410437" transform="rotate(-0 127.101176 161.410437)">Composição racial</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #0c303a" transform="translate(81.450864 185.72975)">Pessoas do grupo</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #0c303a" transform="translate(78.399114 198.72975)">÷ total de pessoas</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0c303a" x="360.042353" y="161.309812" transform="rotate(-0 360.042353 161.309812)">Serviços domiciliares</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #0c303a" transform="translate(292.863228 186.94525)">Domicílios na modalidade</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #0c303a" transform="translate(317.967853 199.73725)">÷ total de DPPO</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0c303a" x="592.983529" y="161.533812" transform="rotate(-0 592.983529 161.533812)">Referência proporcional</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #0c303a" transform="translate(536.249092 185.818312)">Participação do grupo</text>
+    <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; fill: #0c303a" transform="translate(525.220217 198.72975)">nos cinco quintis reunidos</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3c97d58bc0">
+   <rect x="2.16" y="2.16" width="720" height="219.6"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,11 @@
+﻿indicador,cenario,n,minimo,mediana,maximo
+Rendimento médio do responsável (R$),observado,30429,433.33,2540.46,115680.0
+Rendimento mediano do responsável (R$),observado,30429,400.0,2000.0,20000.0
+Branca (%),células divulgadas; ausências excluídas,30404,0.0,45.6140350877193,100.0
+Preta (%),células divulgadas; ausências excluídas,29798,0.0,7.7469840564188575,89.47368421052632
+Parda (%),células divulgadas; ausências excluídas,30389,0.0,45.24271844660194,99.42857142857144
+Amarela (%),células divulgadas; ausências excluídas,23594,0.0,0.0,29.52182952182952
+Indígena (%),células divulgadas; ausências excluídas,24427,0.0,0.0,100.0
+Água por rede (%),ponto médio dos limites de divulgação,30429,0.0,99.46236559139786,100.0
+Esgotamento adotado (%),ponto médio dos limites de divulgação,30429,0.0,98.03921568627452,100.0
+Coleta no domicílio (%),ponto médio dos limites de divulgação,30429,0.0,100.0,100.0

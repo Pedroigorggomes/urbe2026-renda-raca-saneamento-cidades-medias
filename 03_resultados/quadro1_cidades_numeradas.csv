@@ -1,0 +1,93 @@
+numero,NM_REGIAO,UF,NM_MUN,CD_MUN
+1,Norte,AC,Rio Branco,1200401
+2,Norte,PA,Altamira,1500602
+3,Norte,PA,Barcarena,1501303
+4,Norte,PA,Castanhal,1502400
+5,Norte,PA,Itaituba,1503606
+6,Norte,PA,Marabá,1504208
+7,Norte,PA,Parauapebas,1505536
+8,Norte,PA,Santarém,1506807
+9,Norte,RO,Ji-Paraná,1100122
+10,Norte,RO,Porto Velho,1100205
+11,Norte,RR,Boa Vista,1400100
+12,Norte,TO,Araguaína,1702109
+13,Norte,TO,Palmas,1721000
+14,Nordeste,AL,Arapiraca,2700300
+15,Nordeste,BA,Alagoinhas,2900702
+16,Nordeste,BA,Barreiras,2903201
+17,Nordeste,BA,Eunápolis,2910727
+18,Nordeste,BA,Ilhéus,2913606
+19,Nordeste,BA,Jequié,2918001
+20,Nordeste,BA,Luís Eduardo Magalhães,2919553
+21,Nordeste,BA,Porto Seguro,2925303
+22,Nordeste,BA,Teixeira de Freitas,2931350
+23,Nordeste,BA,Vitória da Conquista,2933307
+24,Nordeste,CE,Sobral,2312908
+25,Nordeste,MA,Caxias,2103000
+26,Nordeste,PB,Campina Grande,2504009
+27,Nordeste,PB,Patos,2510808
+28,Nordeste,PE,Garanhuns,2606002
+29,Nordeste,RN,Mossoró,2408003
+30,Centro-Oeste,GO,Águas Lindas de Goiás,5200258
+31,Centro-Oeste,GO,Anápolis,5201108
+32,Centro-Oeste,GO,Catalão,5205109
+33,Centro-Oeste,GO,Formosa,5208004
+34,Centro-Oeste,GO,Rio Verde,5218805
+35,Centro-Oeste,MS,Dourados,5003702
+36,Centro-Oeste,MS,Três Lagoas,5008305
+37,Centro-Oeste,MT,Rondonópolis,5107602
+38,Centro-Oeste,MT,Sinop,5107909
+39,Centro-Oeste,MT,Sorriso,5107925
+40,Sudeste,ES,Cachoeiro de Itapemirim,3201209
+41,Sudeste,ES,Colatina,3201506
+42,Sudeste,ES,São Mateus,3204906
+43,Sudeste,MG,Araguari,3103504
+44,Sudeste,MG,Araxá,3104007
+45,Sudeste,MG,Barbacena,3105608
+46,Sudeste,MG,Conselheiro Lafaiete,3118304
+47,Sudeste,MG,Governador Valadares,3127701
+48,Sudeste,MG,Itabira,3131703
+49,Sudeste,MG,Lavras,3138203
+50,Sudeste,MG,Montes Claros,3143302
+51,Sudeste,MG,Nova Serrana,3145208
+52,Sudeste,MG,Passos,3147907
+53,Sudeste,MG,Pouso Alegre,3152501
+54,Sudeste,MG,Sete Lagoas,3167202
+55,Sudeste,MG,Teófilo Otoni,3168606
+56,Sudeste,MG,Varginha,3170701
+57,Sudeste,SP,Araçatuba,3502804
+58,Sudeste,SP,Araras,3503307
+59,Sudeste,SP,Barretos,3505500
+60,Sudeste,SP,Bauru,3506003
+61,Sudeste,SP,Birigui,3506508
+62,Sudeste,SP,Botucatu,3507506
+63,Sudeste,SP,Catanduva,3511102
+64,Sudeste,SP,Guarujá,3518701
+65,Sudeste,SP,Itapetininga,3522307
+66,Sudeste,SP,Jaú,3525300
+67,Sudeste,SP,Marília,3529005
+68,Sudeste,SP,Ourinhos,3534708
+69,Sudeste,SP,Pindamonhangaba,3538006
+70,Sudeste,SP,Piracicaba,3538709
+71,Sudeste,SP,Presidente Prudente,3541406
+72,Sudeste,SP,Rio Claro,3543907
+73,Sudeste,SP,São Carlos,3548906
+74,Sudeste,SP,Sertãozinho,3551702
+75,Sul,PR,Apucarana,4101408
+76,Sul,PR,Cascavel,4104808
+77,Sul,PR,Foz do Iguaçu,4108304
+78,Sul,PR,Guarapuava,4109401
+79,Sul,PR,Paranaguá,4118204
+80,Sul,PR,Ponta Grossa,4119905
+81,Sul,PR,Toledo,4127700
+82,Sul,PR,Umuarama,4128104
+83,Sul,RS,Bagé,4301602
+84,Sul,RS,Bento Gonçalves,4302105
+85,Sul,RS,Erechim,4307005
+86,Sul,RS,Passo Fundo,4314100
+87,Sul,RS,Rio Grande,4315602
+88,Sul,RS,Santa Cruz do Sul,4316808
+89,Sul,RS,Santa Maria,4316907
+90,Sul,RS,Uruguaiana,4322400
+91,Sul,SC,Chapecó,4204202
+92,Sul,SC,Lages,4209300

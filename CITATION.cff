@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Se usar este acervo, cite-o conforme abaixo."
+title: "Renda, raça e infraestrutura de saneamento em cidades médias brasileiras: base setorial do Censo 2022 e scripts de reprodução"
+version: 2.0.0
+date-released: 2026-11-29
+license: CC-BY-4.0
+type: dataset
+authors:
+  - family-names: Gomes
+    given-names: Pedro Igor Galvão
+    affiliation: Universidade Federal do Tocantins
+  - family-names: Albieri
+    given-names: Lucimara
+    affiliation: Universidade Federal do Tocantins
+keywords:
+  - cidades médias
+  - saneamento
+  - justiça ambiental
+  - equidade racial
+  - Censo Demográfico 2022
+references:
+  - type: dataset
+    title: "Mid-sized cities environmental inequality: Race, income, and environmental (in)justice in Brazilian mid-sized cities"
+    authors:
+      - family-names: Gomes
+        given-names: Pedro Igor Galvão
+    year: 2025
+    doi: 10.5281/zenodo.17518966

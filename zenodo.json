@@ -1,0 +1,16 @@
+{
+  "title": "Renda, raça e infraestrutura de saneamento em cidades médias brasileiras: base setorial do Censo 2022 e scripts de reprodução",
+  "upload_type": "dataset",
+  "description": "<p>Acervo de reprodução do artigo <em>Renda, raça e infraestrutura de saneamento em cidades médias brasileiras: evidências de injustiça ambiental</em> (revista urbe, manuscrito URBE-2026-0168, versão revisada). Reúne a base setorial derivada do Censo Demográfico 2022 para os 31.110 setores urbanos de 92 cidades médias, a matriz de vizinhança, os recortes geográficos usados nas figuras, as tabelas suplementares S1 a S8 e os scripts numerados que reproduzem as tabelas e as figuras.</p><p>Esta versão substitui, para o artigo, a renda domiciliar de 2010 compatibilizada com a malha de 2022 (usada na dissertação e no depósito 10.5281/zenodo.17518966) pelo rendimento médio mensal das pessoas responsáveis (V06004) divulgado por setor censitário para o Censo 2022, com a mediana (V06006) como sensibilidade.</p>",
+  "creators": [
+    {"name": "Gomes, Pedro Igor Galvão", "affiliation": "Universidade Federal do Tocantins"},
+    {"name": "Albieri, Lucimara", "affiliation": "Universidade Federal do Tocantins"}
+  ],
+  "keywords": ["cidades médias", "saneamento", "justiça ambiental", "equidade racial", "segregação socioespacial", "Censo Demográfico 2022", "setores censitários"],
+  "license": "cc-by-4.0",
+  "language": "por",
+  "version": "2.0.0",
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.17518966", "relation": "isDerivedFrom", "resource_type": "software", "scheme": "doi"}
+  ]
+}

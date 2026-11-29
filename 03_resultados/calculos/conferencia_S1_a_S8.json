@@ -1,0 +1,134 @@
+{
+  "tolerancia_absoluta": 1e-10,
+  "tabelas": [
+    {
+      "id": "S1",
+      "linhas": 92,
+      "chaves": [
+        "CD_MUN",
+        "NM_MUN",
+        "NM_REGIAO"
+      ],
+      "desvio_maximo_absoluto_por_campo": {
+        "setores": 0.0,
+        "populacao": 0.0,
+        "DPPO": 0.0,
+        "setores_renda": 0.0,
+        "cobertura_rendimento_pct": 0.0
+      },
+      "sha256_referencia": "482906114b790447014b9cf5e690a97c3e7e6ccd664f63ae153243a97ad35630"
+    },
+    {
+      "id": "S2",
+      "linhas": 460,
+      "chaves": [
+        "CD_MUN",
+        "Q_setores"
+      ],
+      "desvio_maximo_absoluto_por_campo": {
+        "setores": 0.0,
+        "pessoas": 0.0,
+        "rendimento_min": 0.0,
+        "rendimento_max": 0.0
+      },
+      "sha256_referencia": "c137698a1388489e290ec73cd2f4d0578236558e450e647346bf2f5d3ae7f8a2"
+    },
+    {
+      "id": "S3",
+      "linhas": 10,
+      "chaves": [
+        "indicador"
+      ],
+      "desvio_maximo_absoluto_por_campo": {
+        "n": 0.0,
+        "minimo": 0.0,
+        "mediana": 0.0,
+        "maximo": 0.0
+      },
+      "sha256_referencia": "169a3a5abed0b2bdabd20013ed0319202a14fad0b4aa1569a0a47f9b0ed50680"
+    },
+    {
+      "id": "S4",
+      "linhas": 240,
+      "chaves": [
+        "regiao",
+        "quintil",
+        "indicador"
+      ],
+      "desvio_maximo_absoluto_por_campo": {
+        "setores": 0.0,
+        "denominador": 0.0,
+        "limite_inferior": 0.0,
+        "limite_superior": 0.0
+      },
+      "sha256_referencia": "811bdae51848e5be8f97a722bf9f4cb1a18e6edf784fc40f3456ab8a04a462ba"
+    },
+    {
+      "id": "S5",
+      "linhas": 4416,
+      "chaves": [
+        "CD_MUN",
+        "indicador",
+        "tratamento",
+        "metodo"
+      ],
+      "desvio_maximo_absoluto_por_campo": {
+        "n": 0.0,
+        "coeficiente": 2.220446049250313e-16,
+        "p_independencia": 3.219646771412954e-15,
+        "q_BY_independencia": 8.43769498715119e-15
+      },
+      "sha256_referencia": "73029dff66215ce00588e64e8460753467335bdf1df112efa9893abdcb619f55"
+    },
+    {
+      "id": "S6",
+      "linhas": 828,
+      "chaves": [
+        "CD_MUN",
+        "indicador"
+      ],
+      "desvio_maximo_absoluto_por_campo": {
+        "n": 0.0,
+        "ilhas_excluidas": 0.0,
+        "I": 4.440892098500626e-16,
+        "esperanca": 0.0,
+        "p_permutacao_bicaudal": 0.0,
+        "q_BY": 0.0
+      },
+      "sha256_referencia": "ed93a407e1532415247fe186df92832cfd6cb4c76bc3501db90a8f486c2f8301"
+    },
+    {
+      "id": "S7",
+      "linhas": 5520,
+      "chaves": [
+        "CD_MUN",
+        "renda",
+        "categoria_racial",
+        "tratamento_supressao",
+        "metodo"
+      ],
+      "desvio_maximo_absoluto_por_campo": {
+        "n": 0.0,
+        "correlacao": 2.3869795029440866e-15
+      },
+      "sha256_referencia": "55c4b6141389572edb2746ac269ceb31e67795899a94401704f1235b112bcf8c"
+    },
+    {
+      "id": "S8",
+      "linhas": 30,
+      "chaves": [
+        "regiao",
+        "quintil"
+      ],
+      "desvio_maximo_absoluto_por_campo": {
+        "DPPO": 0.0,
+        "domicilio_ou_cacamba_inferior": 0.0,
+        "domicilio_ou_cacamba_superior": 0.0,
+        "so_domicilio_inferior": 0.0,
+        "so_domicilio_superior": 0.0
+      },
+      "sha256_referencia": "29c124ecacdcb6adf86327ae3cce23399b6e5ed315fa2a4a21260aa762b85308"
+    }
+  ],
+  "linhas": 11596
+}

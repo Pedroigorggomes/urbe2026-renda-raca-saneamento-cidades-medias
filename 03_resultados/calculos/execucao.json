@@ -1,0 +1,23 @@
+{
+  "base_sha256": "53999dcba9d4d559848d4d240e6c72cbd49474fa77e9e833828fe2c58b930330",
+  "edges_sha256": "347979cd181d1cc3bf66893cbfbed9307cf85c770b19e0f0e649a0818fcf1b73",
+  "setores": 31110,
+  "municipios": 92,
+  "setores_renda_valida": 30429,
+  "arestas_nao_direcionadas": 84141,
+  "testes_Moran": 828,
+  "permutacoes": 999,
+  "semente": 20261007,
+  "versoes": {
+    "python": "3.14.3",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1"
+  },
+  "limitacoes": [
+    "Reproduz analise da base derivada fornecida; nao reconstrui supressoes a partir dos arquivos brutos IBGE.",
+    "P-valores de correlacao supoem independencia; Moran nao corrige esses p-valores.",
+    "Permutacoes zero gera somente I, sem p ou q de Moran.",
+    "Nao reproduz sensibilidade coleta+cacamba, mapas ou extracao de DPPO; dependem dos insumos adicionais documentados."
+  ]
+}

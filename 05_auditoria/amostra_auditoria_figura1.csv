@@ -1,0 +1,10 @@
+exemplo,municipio,uf,populacao_urbana_setores,soma_do_conjunto,situacao
+1,Araguaína,TO,166572,175409,permanece (100 a 500 mil; soma abaixo de 500 mil)
+1,Wanderlândia,TO,8837,175409,abaixo de 100 mil
+2,Macapá,AP,418800,522032,excluída (soma acima de 500 mil)
+2,Santana,AP,103232,522032,excluída (soma acima de 500 mil)
+3,Campina Grande,PB,406198,466365,permanece (100 a 500 mil; soma abaixo de 500 mil)
+3,Lagoa Seca,PB,15001,466365,abaixo de 100 mil
+3,Massaranduba,PB,8547,466365,abaixo de 100 mil
+3,Puxinanã,PB,8126,466365,abaixo de 100 mil
+3,Queimadas,PB,28493,466365,abaixo de 100 mil
